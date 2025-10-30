@@ -1,0 +1,724 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    
+}
+
+@font-face {
+    font-family: f1;
+    src: url(./flutterfont1.woff2);
+}
+@font-face {
+    font-family: f2;
+    src: url(./flutterfont2.woff2);
+}
+
+body{
+    background-color: #FFFFFF;
+}
+
+@mixin flex-style($gap:0rem){
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: $gap;
+}
+
+
+
+main{
+    width: 100%;
+    // background-color: lightblue;
+
+
+    .view1{
+        width: 100%;
+        background: linear-gradient(  rgba(226, 247, 255, 0.748) 20%  , rgba(243, 188, 196, 0.512) );
+        @include flex-style(0rem);
+        padding: .7rem;
+        align-items: center;
+
+
+
+
+        .top{
+            width: 100%;
+            @include flex-style(4.5rem);
+            flex-direction: column-reverse;
+            padding: 2rem ;
+           
+
+            p{
+                font-size:2.9rem ;
+                text-align:center;
+                font-family: f1;
+                font-weight: 600;
+                line-height: 2.8rem;
+
+            }
+
+
+
+            .top-img{
+                width: 100%;
+
+                img{
+                    width: 100%;
+                }
+            }
+
+        }
+
+        .bottom{
+            width: 100%;
+            padding: 3rem 2rem;
+           
+
+            p{
+                font-size: 1.9rem;
+                font-family: f1;
+                font-weight: 400;
+                text-align: center;
+                line-height: 2.4rem;
+                
+            }
+
+        }
+    
+    
+
+    }
+    .view2{
+        width: 100%;
+        @include flex-style(0rem);
+        padding: .7rem;
+        
+
+
+        .card{
+            width: 100%;
+            padding: 2rem 1rem;
+            @include flex-style(1.7rem);
+
+
+            h3{
+                font-size: 1.5rem;
+                font-family: f2;
+                font-weight: 600;
+                
+            }
+
+            p{
+                font-size: 1.2rem;
+                font-family: f2;
+                font-weight: 300;
+            }
+
+
+            .cardimg{
+                width: 100%;
+
+                img{
+                    width: 100%;
+                }
+            }
+
+        }
+    }
+    .view3{
+        width: 100%;
+        @include flex-style(4rem);
+        padding: .7rem;
+
+        .layout{
+            width: 100%;
+            @include flex-style(2rem);
+            flex-direction: column-reverse;
+            padding: 0 .7rem;
+
+            .top{
+                width: 90%;
+                @include flex-style(.7rem);
+
+                h4{
+                    font-size: 1.3rem;
+                    font-family: f1;
+                    font-weight: 600;
+                    color: rgba(54, 54, 54, 0.956);
+                }
+
+                h3{
+                    font-size: 2.7rem;
+                    font-family: f1;
+                    font-weight: 600;
+                }
+
+                p{
+                    font-size: 1.1rem;
+                    font-family: f1;
+                    font-weight: 500;
+                    padding: .6rem 0;
+                    color:rgba(54, 54, 54, 0.777);
+                }
+
+
+                .top-bottom{
+                    width: 100%;
+                    @include flex-style(1.5rem);
+
+
+                    button{
+                        width: 70%;
+                        font-size: 1rem;
+                        font-family: f1;
+                        font-weight: 400;
+                        text-align: center;
+                        border:1px solid #0468D7;
+                        border-radius: 30px;
+                        padding: .7rem 1rem;
+                        color: #0468D7;
+                        background-color: transparent;
+
+
+                    }
+
+                    button:hover{
+                        cursor: pointer;
+                        color: whitesmoke;
+                        background-color: #0468D7;
+                        border: none;
+                    }
+
+
+                    a{
+                        font-size: 1rem;
+                        font-family: f1;
+                        font-weight: 600;
+                        color: black;
+                        text-decoration: none;
+                        padding: 0 1.5rem;
+
+
+                        i{
+                            font-weight: 500;
+                        }
+                    }
+
+                   
+                }
+            }
+
+            .bottom{
+                width: 100%;
+
+
+                img{
+                    width: 100%;
+                }
+            }
+        }
+
+        #layout2{
+            background: linear-gradient(  rgba(226, 247, 255, 0.381) 10%  , rgba(255, 255, 224, 0.808) );
+            padding: 3rem 1rem;
+
+            .top{
+
+
+                h3{
+                    line-height: 2.7rem;
+                }
+            }
+        }
+        #layout3{
+            padding: 3rem 1rem;
+
+            .top{
+
+
+                h3{
+                    line-height: 2.6rem;
+                }
+            
+                .top-bottom{
+
+                    button{
+                        width: 50%;
+                    }
+                }
+            
+            }
+
+            
+        }
+
+        #layout4{
+            background: linear-gradient(  rgba(226, 247, 255, 0.381) 5%  , rgba(255, 255, 224, 0.808) );
+            padding: 3rem 1rem;
+
+            .top{
+                width: 95%;
+
+
+                h3{
+                    line-height: 2.6rem;
+                }
+            .top-bottom{
+
+                button{
+                    width: 60%;
+                }
+            }
+            
+            
+            }
+        }
+    }
+    .view4{
+       width: 100%;
+       padding: 2rem;
+
+       .bluecard{
+            width: 100%;
+            background-color: #042449;
+            background-image: url("./bgview4.png");
+            background-position: center;
+            background-size: cover;
+            @include flex-style(1.8rem);
+            // margin:4rem 1.2rem ;
+            border: none;
+            border-radius: 2rem;
+            padding:  6rem 3rem;
+            color: whitesmoke;
+
+            .top{
+                width: 100%;
+                @include flex-style(1rem);
+
+
+                h3{
+                    font-size: 2.5rem;
+                    font-family: f1;
+                    font-weight: 600;
+
+                }
+
+                p{
+                    font-size: 1.1rem;
+                    font-family: f2;
+                    font-family: 500;
+
+                }
+
+          
+            }
+
+
+
+        
+
+            .bottom{
+                width: 80%;
+                @include flex-style(1rem);
+
+
+                button{
+                    width: 50%;
+                    font-size: 1rem;
+                    font-family: f1;
+                    font-weight: 600;
+                    color: #0468D7;
+                    padding: .6rem;
+                    border: none;
+                    border-radius: 2rem;
+
+                }
+
+                a{
+                    font-size: 1rem;
+                    font-family: f1;
+                    font-weight: 600;
+                    text-decoration: none;
+                    color: whitesmoke;
+                    padding: 0 1.7rem;
+
+                    i{
+                        padding: 0 .5rem;
+                    }
+                
+                }
+
+            }
+        }
+    }
+    .view5{
+        width: 100%;
+        background-color: #F8F9FA;
+        @include flex-style(0rem);
+        padding: 4rem;
+
+        .top{
+            width: 100%;
+            @include flex-style(4rem);
+
+           .flutter-link{
+            width: 100%;
+            @include flex-style(3rem);
+            padding:0 1rem ;
+           
+
+            li{
+                list-style-type: none;
+                padding: .5rem 0;
+                
+
+
+
+                p{
+                    font-size: 1.2rem;
+                    font-family: f1;
+                    font-weight:600;
+                
+
+                
+                }
+
+
+                a{
+                    font-size: 1.1rem;
+                    font-family: f1;
+                    font-weight: 400;
+                    text-decoration: none;
+                    color: rgba(60, 60, 60, 0.808);
+                    cursor: pointer;
+                
+
+                 }
+            }
+
+
+          
+
+
+
+            
+            
+
+            
+
+
+           
+
+
+            
+            
+             }
+        }
+
+        .bottom{
+            width: 100%;
+            @include flex-style(2rem);
+            padding:  4rem .7rem;
+
+
+
+
+            .bottom-top{
+                font-size: 1.4rem;
+                @include flex-style(0rem);
+                flex-direction: row;
+            }
+
+            .bottom-mid{
+                width: 100%;
+                @include flex-style(.7rem);
+                color: rgba(60, 60, 60, 0.808);
+
+
+                .bmid-top{
+                    font-size: 1rem;
+                    font-family: f1;
+                    font-weight: 400;
+                    text-align: center;
+                }
+
+                .bmid-down{
+                    @include flex-style(1.3rem);
+                    flex-direction: row;
+                    justify-content: center;
+
+                    a{
+                        font-size: 1rem;
+                        font-family: f1;
+                        font-family: 400;
+                        text-decoration: none;
+                        color: rgba(60, 60, 60, 0.808);
+                        cursor: pointer;
+
+                        
+                    }
+                }
+
+                
+
+            }
+
+            
+        }
+
+    }  
+
+}
+
+
+
+@media(min-width:900px){
+    main{
+
+        .view1{
+            padding: 2rem 10rem;
+
+
+            .top{
+                width: 100%;
+                flex-direction: row;
+                align-items: center;
+                
+
+
+               p{
+                width: 50%;
+                font-size: 4.6rem;
+                line-height: 4.2rem;
+                text-align: start;
+               }
+
+               .top-img{
+                    width: 50%;
+
+                    img{
+                        width: 100%;
+                    }
+               
+            
+                 }
+
+              
+
+             
+            }
+
+            .bottom{
+                width: 80%;
+                padding: 4rem 0;
+            }
+
+
+
+
+            
+        
+        }
+
+        .view2{
+            width: 100%;
+            flex-direction: row;
+            justify-content: space-around;
+            margin-top: 3rem;
+
+            .card{
+                width: 25%;
+                gap: 1.6rem;
+
+                h3{
+                    font-size: 1.6;
+                }
+
+
+                p{
+                    font-size: 1.3rem;
+                }
+            }
+
+        
+        }
+        .view3{
+            gap: 0rem;
+            
+            #layout1, #layout3{
+                flex-direction: row;
+                justify-content: start;
+                padding:0 4rem ;
+
+                .top{
+                    width: 50%;
+                    @include flex-style(1.3rem);
+                    justify-content:center;
+
+
+                    h4{
+                        font-size: 1.6rem;
+                    }
+
+                    h3{
+                        font-size: 4rem;
+                    }
+
+
+                    p{
+                        font-size: 1.5rem;
+                    }
+                    
+
+                    .top-bottom{
+                        width: 90%;
+                        flex-direction: row;
+                        justify-content: start;
+                        text-align: center;
+                    
+
+
+                        button{
+                            width: 35%;
+                        }
+
+                        a{
+                            padding: 1rem;
+                        }
+                    }
+                }
+
+
+                .bottom{
+                    width: 50%;
+                }
+            }
+
+            #layout2, #layout4{
+                flex-direction: row-reverse;
+                justify-content: start;
+                padding: 0 4rem;
+
+                .top{
+                    width: 40%;
+                    @include flex-style(1.3rem);
+                    justify-content:center;
+
+
+                    h4{
+                        font-size: 1.6rem;
+
+                    }
+
+                    h3{
+                        font-size: 4rem;
+                        line-height: 4rem;
+
+                    }
+
+                    p{
+                        font-size: 1.3rem;
+                    }
+                    
+                  .top-bottom{
+                    button{
+                        width: 40%;
+                       
+                    }
+                  }  
+
+
+                }
+
+                .bottom{
+                    width: 50%;
+                }
+            }
+        }
+
+        .view4{
+            padding: 5rem 8rem;
+
+
+            .bluecard{
+                padding: 5rem 3rem;
+
+                .top{
+
+
+                    h3{
+                        font-size: 4rem;
+                    }
+
+                    p{
+                        font-size: 1.3rem;
+                        font-weight: 600;
+                    }
+                }
+
+
+                .bottom{
+                    width: 35%;
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 0rem;
+                    button{
+                        width: 28%;
+                    }
+                }
+            }
+        }
+        .view5{
+            
+
+            .top{
+                width: 100%;
+                flex-direction: row;
+                gap: 20rem;
+                
+                .flutter-link{
+                    width: 100%;
+                    flex-direction: row;
+                    justify-content: center;
+                    gap: 8rem;
+                }
+                
+            }
+
+            .bottom{
+                width: 100%;
+
+                .bottom-top{
+                    justify-content: flex-start;
+                    gap: 2rem;
+                }
+
+                .bottom-mid{
+                    flex-direction: row;
+                    gap: 10rem;
+
+                    .bmid-top{
+                        text-align: start;
+                    }
+                }
+            }
+        }
+
+    }
+}        
+
+        
+
+
+
+
+
+
+
